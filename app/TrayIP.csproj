@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <!-- basics -->
+	  <TargetFramework>net8.0-windows</TargetFramework>
+	  <UseWindowsForms>true</UseWindowsForms>
+	  <AssemblyName>TrayIP</AssemblyName>
+	  <RootNamespace>TrayIP</RootNamespace>
+	  <PublishSingleFile>true</PublishSingleFile>
+	  <PublishTrimmed>false</PublishTrimmed>
+	  <OutputType>WinExe</OutputType>
+	  <Nullable>enable</Nullable>
+	  <ImplicitUsings>enable</ImplicitUsings>
+	  <SelfContained>true</SelfContained>
+	  <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+	  <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+	  <ApplicationIcon>assets\app.ico</ApplicationIcon>
+	  
+	  <!-- Version -->
+	  <Version>1.0.0</Version>
+	  <FileVersion>1.0.0.0</FileVersion>
+	  <AssemblyVersion>1.0.0.0</AssemblyVersion>
+
+	  <!-- File Properties -->
+	  <AssemblyTitle>TrayIP</AssemblyTitle>
+	  <Description>A tiny Windows tray utility that shows your public IP address.</Description>
+	  <Company>https://github.com/jjakub-cz/</Company>
+	  <Product>TrayIP</Product>
+	  <Copyright>© 2025 jjakub-cz</Copyright>
+	  <NeutralLanguage>en</NeutralLanguage>
+
+	  <!-- Užitečné metadata (nejsou vidět jako klikací link, ale hodí se pro tooling/NuGet) -->
+	  <Authors>jjakub-cz</Authors>
+	  <PackageProjectUrl>https://github.com/jjakub-cz/trayip</PackageProjectUrl>
+	  <RepositoryUrl>https://github.com/jjakub-cz/trayip</RepositoryUrl>
+	  <RepositoryType>git</RepositoryType>
+	  <Comments>Repo: https://github.com/jjakub-cz/trayip</Comments>
+
+	  <!-- Volitelné: zapiš URL i do komentáře, ať je „vidět“ v Properties -->
+	  <Comments>Repo: https://github.com/jjakub-cz/trayip</Comments>
+
+	  <!-- WinForms a publish doporučení -->
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="assets\app.ico" />
+  </ItemGroup>
+
+</Project>
